@@ -2,7 +2,7 @@
 
 An Android app that reads your Aegir smart water meter and sounds an alarm when a tap seems to have been left open.
 
-### [⬇ Download for Android](https://github.com/stephenkraj/water-watch-download/releases/latest/download/water-watch.apk)
+### [⬇ Download for Android](https://github.com/stephenkraj/water-watch-download/releases/latest/download/Water-Watch.apk)
 
 ![Total downloads](https://img.shields.io/github/downloads/stephenkraj/water-watch-download/total?label=downloads&color=1F6FE0) ![Latest version](https://img.shields.io/github/v/release/stephenkraj/water-watch-download?label=version&color=1F6FE0)
 
