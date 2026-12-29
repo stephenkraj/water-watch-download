@@ -1,1 +1,34 @@
-# water-watch-download
+# 💧 Water Watch
+
+An Android app that reads your Aegir smart water meter and sounds an alarm when a tap seems to have been left open.
+
+### [⬇ Download for Android](https://github.com/stephenkraj/water-watch-download/releases/latest/download/water-watch.apk)
+
+![Total downloads](https://img.shields.io/github/downloads/stephenkraj/water-watch-download/total?label=downloads&color=1F6FE0) ![Latest version](https://img.shields.io/github/v/release/stephenkraj/water-watch-download?label=version&color=1F6FE0)
+
+## What it does
+
+- Alarm for a possible open tap, for water running at night, or for any use while you are away
+- This month's litres, cost and expected bill, with a monthly budget
+- Daily and hourly charts, and a two-week pattern view
+- Weekly summary
+- Download your data as Excel, CSV or PDF
+
+![Screens with sample data](screens.png)
+
+## Install
+
+1. You need an Android phone (version 8 or newer) and a flat with an Aegir meter that you can already see on [aegir.app](https://aegir.app). It does not work on iPhone.
+2. Tap **Download for Android** above and open the file. If Android asks, allow your browser to install apps.
+3. Sign in with the mobile number registered with Aegir. You get a code by SMS.
+4. Allow notifications and background checks, then use **Settings > Send test alert** to hear the alarm.
+
+To update, install the newest version over the old one. Your settings stay.
+
+## Please know
+
+- **Alarms are not instant.** Aegir's readings arrive in hourly totals, so an alarm can come an hour or two after a tap is opened. Do not rely on it as your only protection against flooding.
+- **Your data stays on your phone.** The app talks only to aegir.app. It has no ads and no tracking.
+- **This is a personal project.** It is not made, checked or supported by Aegir or i47 Labs, and it can stop working if their website changes.
+
+Built by Stephen Kanakaraj
