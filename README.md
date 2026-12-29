@@ -18,9 +18,9 @@ An Android app that reads your Aegir smart water meter and sounds an alarm when 
 
 ## Install
 
-**Watch the 1-minute install video:**
+**1-minute install video, with voice guidance:** [tap to download it (2 MB)](https://github.com/stephenkraj/water-watch-download/raw/main/install-video.mp4), then open it on your phone.
 
-[<img src="install-video.png" width="360" alt="Play the install video">](https://github.com/stephenkraj/water-watch-download/blob/main/install-video.mp4)
+[<img src="install-video.png" width="360" alt="Download the install video">](https://github.com/stephenkraj/water-watch-download/raw/main/install-video.mp4)
 
 Or follow these steps:
 
