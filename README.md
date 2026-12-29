@@ -18,6 +18,12 @@ An Android app that reads your Aegir smart water meter and sounds an alarm when 
 
 ## Install
 
+**Watch the 1-minute install video:**
+
+[<img src="install-video.png" width="360" alt="Play the install video">](https://github.com/stephenkraj/water-watch-download/blob/main/install-video.mp4)
+
+Or follow these steps:
+
 1. You need an Android phone (version 8 or newer) and a flat with an Aegir meter that you can already see on [aegir.app](https://aegir.app). It does not work on iPhone.
 2. Tap **Download for Android** above and open the file. If Android asks, allow your browser to install apps.
 3. Sign in with the mobile number registered with Aegir. You get a code by SMS.
