@@ -6,7 +6,7 @@ An Android app that reads your Aegir smart water meter and sounds an alarm when 
 
 ![Total downloads](https://img.shields.io/github/downloads/stephenkraj/water-watch-download/total?label=downloads&color=1F6FE0) ![Latest version](https://img.shields.io/github/v/release/stephenkraj/water-watch-download?label=version&color=1F6FE0)
 
-**[What's new](CHANGELOG.md)** · If you have version 0.1.21, please update: its alarm can be missed while the phone is asleep.
+**[What's new](CHANGELOG.md)** · If you have version 0.1.21, please [update](#update): its alarm can be missed while the phone is asleep.
 
 ## What it does
 
@@ -33,7 +33,25 @@ Or follow these steps:
 4. Allow notifications and background checks, then use **Settings > Ring in 1 minute** and lock your phone to test the alarm.
 5. On Samsung phones, set the app's battery to **Unrestricted**. Don't use **Force stop**: it turns the alarms off until you open the app again.
 
-To update, install the newest version over the old one. Your settings stay.
+## Update
+
+Don't uninstall the old version. If you do, you lose your settings and have to sign in again.
+
+1. Tap **Download for Android** at the top of this page and open the file.
+2. Tap **Update**. If Android asks, allow your browser to install apps, then go back.
+3. Open the app once.
+4. Scroll to the bottom of **Settings** and check that it shows the newest version number.
+5. Use **Settings > Ring in 1 minute** and lock your phone to test the alarm.
+
+## Found a problem?
+
+In the app, open **Settings > Share log** and send the log to Stephen, or tap the email address at the bottom of **Settings**. Please say:
+
+- what happened, what you expected, and at what time
+- your phone model
+- the version number at the bottom of **Settings**
+
+The log shows when the app checked and how much water was used, so send it privately, not in a group or on this page. Ideas are welcome too.
 
 ## Please know
 
